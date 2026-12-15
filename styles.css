@@ -469,6 +469,7 @@ p {
 }
 
 .hero-portrait-wrap {
+  position: relative;
   width: min(82vw, 350px);
   aspect-ratio: 9 / 10;
   border-radius: var(--radius-md);
@@ -478,10 +479,23 @@ p {
   box-shadow: 0 30px 70px rgba(0, 0, 0, 0.65);
 }
 
+.hero-portrait-wrap::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 25% 20%, rgba(255, 85, 26, 0.24), transparent 55%),
+    linear-gradient(180deg, rgba(10, 10, 10, 0.08) 0%, rgba(10, 10, 10, 0.2) 60%, rgba(10, 10, 10, 0.72) 100%);
+  mix-blend-mode: multiply;
+}
+
 .hero-portrait {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center 22%;
+  filter: contrast(1.08) brightness(0.94);
 }
 
 .hero-copy-row {
