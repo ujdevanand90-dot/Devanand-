@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Devanand — 18-year-old web developer, designer, animator, and content creator from Pulpally, Wayanad, Kerala, India. Currently learning German (B2) for Ausbildung.">
+  <title>Devanand — Web, Design &amp; Animation Portfolio</title>
+
+  <!-- Fonts matching the bold condensed + crisp geometric editorial reference -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="Devanand home">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>DEVANAND</span>
+      </a>
+
+      <nav class="nav-links" id="primary-nav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#interests">Interests</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn-outline btn-sm nav-cv" href="assets/Devanand-CV.pdf" download data-cv-link>
+          <span>Download CV</span>
+          <span class="arrow" aria-hidden="true">&darr;</span>
+        </a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Toggle navigation menu"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav class="mobile-nav" aria-label="Mobile navigation">
+        <a href="#about">01 / About</a>
+        <a href="#skills">02 / Skills</a>
+        <a href="#projects">03 / Projects</a>
+        <a href="#education">04 / Education</a>
+        <a href="#interests">05 / Interests</a>
+        <a href="#contact">06 / Contact</a>
+        <a class="btn btn-primary mobile-cv-btn" href="assets/Devanand-CV.pdf" download data-cv-link>
+          Download CV &darr;
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- =========================================================
+         HERO SECTION
+    ========================================================== -->
+    <section class="hero" aria-label="Introduction">
+      <div class="hero-backdrop" aria-hidden="true">
+        <div class="hero-glow"></div>
+        <div class="hero-ring hero-ring--inner"></div>
+        <div class="hero-ring hero-ring--outer"></div>
+      </div>
+
+      <div class="container hero-layout">
+        <div class="hero-top-meta reveal">
+          <div class="german-badge" role="status">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Currently learning German &#127465;&#127466;</span>
+          </div>
+          <p class="mono-meta">PULPALLY, WAYANAD &middot; INDIA</p>
+        </div>
+
+        <div class="hero-stage">
+          <div class="hero-portrait-wrap reveal">
+            <!-- REPLACE: Swap src with your own portrait (e.g. assets/images/hero-portrait.jpg) -->
+            <img
+              src="assets/images/hero-portrait.svg"
+              alt="Portrait placeholder for Devanand"
+              class="hero-portrait"
+              width="900"
+              height="1000"
+            >
+          </div>
+
+          <div class="hero-copy-row">
+            <div class="hero-copy-left reveal">
+              <p class="mono-kicker">WEB DEV &middot; BRANDING &middot; 2D ANIMATION</p>
+              <p class="hero-tagline">
+                18-year-old builder, designer, and animator turning ideas into sharp websites, logos, and stories.
+              </p>
+            </div>
+
+            <div class="hero-cta-group reveal">
+              <a class="btn btn-primary" href="#projects">
+                <span>View Projects</span>
+                <span class="arrow" aria-hidden="true">&rarr;</span>
+              </a>
+              <a class="btn btn-ghost" href="assets/Devanand-CV.pdf" download data-cv-link>
+                <span>Download CV</span>
+                <span class="arrow" aria-hidden="true">&darr;</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <h1 class="hero-display-name reveal" aria-label="Devanand">DEVANAND</h1>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         01 // ABOUT SECTION
+    ========================================================== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-bar reveal">
+          <span class="section-index"><span class="sq" aria-hidden="true"></span>01 / ABOUT ME</span>
+          <span class="section-tag">AGE 18 &middot; WAYANAD, KERALA</span>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-media reveal">
+            <div class="portrait-frame">
+              <!-- REPLACE: Swap src with your own photo (e.g. assets/images/about-portrait.jpg) -->
+              <img
+                src="assets/images/about-portrait.svg"
+                alt="Editorial portrait placeholder for Devanand"
+                loading="lazy"
+                width="800"
+                height="900"
+              >
+            </div>
+          </div>
+
+          <div class="about-content">
+            <h2 class="about-headline reveal">
+              CREATIVE, TECH-MINDED, AND SELF-DRIVEN — BUILDING FROM WAYANAD FOR WHAT COMES NEXT.
+            </h2>
+
+            <div class="about-text reveal">
+              <p>
+                I'm Devanand, an 18-year-old creator based in Pulpally, Wayanad, Kerala. I build websites, design clean logos, animate 2D stories, and edit videos with a focus on craft that actually connects.
+              </p>
+              <p>
+                With a strong foundation in programming, web development, animation, and video editing—plus hands-on experience growing content channels—I'm now learning German (targeting B2) to pursue an Ausbildung (vocational training) in Germany.
+              </p>
+            </div>
+
+            <div class="about-highlights">
+              <article class="stat-card reveal">
+                <span class="card-dot" aria-hidden="true"></span>
+                <p class="stat-value">03+</p>
+                <p class="stat-label">Years in Little Kites IT Program building code, games &amp; animation</p>
+              </article>
+
+              <article class="stat-card reveal">
+                <span class="card-dot" aria-hidden="true"></span>
+                <p class="stat-value">B2</p>
+                <p class="stat-label">German language goal for Ausbildung in Germany &#127465;&#127466;</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         02 // SKILLS SECTION
+    ========================================================== -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-bar reveal">
+          <span class="section-index"><span class="sq" aria-hidden="true"></span>02 / SKILLS</span>
+          <span class="section-tag">TOOLS &amp; CAPABILITIES</span>
+        </div>
+
+        <div class="section-head-split reveal">
+          <h2 class="section-title">CRAFTING ACROSS CODE, DESIGN &amp; MOTION</h2>
+          <a class="btn btn-outline" href="assets/Devanand-CV.pdf" download data-cv-link>
+            <span>Download CV</span>
+            <span class="arrow" aria-hidden="true">&darr;</span>
+          </a>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <div class="skill-card-top">
+              <span class="card-dot" aria-hidden="true"></span>
+              <span class="skill-num">01</span>
+            </div>
+            <h3 class="skill-title">Design</h3>
+            <ul class="skill-list">
+              <li>Logo design (Adobe Illustrator)</li>
+              <li>Sketching &amp; visual concepts</li>
+              <li>Clean stylized line art</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card-top">
+              <span class="card-dot" aria-hidden="true"></span>
+              <span class="skill-num">02</span>
+            </div>
+            <h3 class="skill-title">Video</h3>
+            <ul class="skill-list">
+              <li>Video editing in CapCut</li>
+              <li>Short &amp; long-form pacing</li>
+              <li>Content creation for social platforms</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card-top">
+              <span class="card-dot" aria-hidden="true"></span>
+              <span class="skill-num">03</span>
+            </div>
+            <h3 class="skill-title">Tech</h3>
+            <ul class="skill-list">
+              <li>Programming basics &amp; web development</li>
+              <li>2D animation &amp; game making</li>
+              <li>Fast, accurate typing</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card-top">
+              <span class="card-dot" aria-hidden="true"></span>
+              <span class="skill-num">04</span>
+            </div>
+            <h3 class="skill-title">Social Media</h3>
+            <ul class="skill-list">
+              <li>Multi-page Instagram theme pages</li>
+              <li>Curate-and-repost growth systems</li>
+              <li>Faceless YouTube content production</li>
+            </ul>
+          </article>
+
+          <article class="skill-card skill-card--accent reveal">
+            <div class="skill-card-top">
+              <span class="card-dot" aria-hidden="true"></span>
+              <span class="skill-num">05</span>
+            </div>
+            <h3 class="skill-title">Languages</h3>
+            <ul class="skill-list">
+              <li>German — currently learning, aiming for B2 &#127465;&#127466;</li>
+              <li>Preparing for Ausbildung in Germany</li>
+            </ul>
+            <span class="inline-pill">Currently learning German &#127465;&#127466;</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         03 // PROJECTS SECTION
+    ========================================================== -->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-bar reveal">
+          <span class="section-index"><span class="sq" aria-hidden="true"></span>03 / PROJECTS</span>
+          <span class="section-tag">SELECTED WORK</span>
+        </div>
+
+        <div class="watermark-wrap" aria-hidden="true">
+          <p class="watermark-text">PROJECTS</p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card reveal">
+            <div class="project-media">
+              <!-- REPLACE: Swap src with your Hello Shawarma website screenshot -->
+              <img
+                src="assets/images/project-shawarma.svg"
+                alt="Hello Shawarma website preview placeholder"
+                loading="lazy"
+                width="1200"
+                height="780"
+              >
+              <span class="project-status project-status--live">In Progress</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>WEB DEVELOPMENT</span>
+                <span>WAYANAD</span>
+              </div>
+              <h3 class="project-title">Hello Shawarma Website</h3>
+              <p class="project-desc">
+                Designing and building a responsive website for a Middle Eastern restaurant in Vellimadukunnu, Wayanad—focused on menu clarity, local reach, and mobile speed.
+              </p>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card reveal">
+            <div class="project-media">
+              <!-- REPLACE: Swap src with your Dojo 9 logo & branding mockup -->
+              <img
+                src="assets/images/project-dojo9.svg"
+                alt="Dojo 9 logo and branding mockup placeholder"
+                loading="lazy"
+                width="1200"
+                height="780"
+              >
+              <span class="project-status">Branding</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>ADOBE ILLUSTRATOR</span>
+                <span>IDENTITY</span>
+              </div>
+              <h3 class="project-title">Dojo 9 Logo &amp; Branding</h3>
+              <p class="project-desc">
+                Portfolio logo and brand identity project crafted in Adobe Illustrator for a martial arts gym—covering mark concept, color palette, typography, and real-world mockups.
+              </p>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card reveal">
+            <div class="project-media">
+              <!-- REPLACE: Swap src with screenshots of your Instagram theme pages -->
+              <img
+                src="assets/images/project-instagram.svg"
+                alt="Instagram theme pages feed placeholder"
+                loading="lazy"
+                width="1200"
+                height="780"
+              >
+              <span class="project-status">Growth</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>SOCIAL MEDIA</span>
+                <span>MULTI-PAGE</span>
+              </div>
+              <h3 class="project-title">Instagram Theme Pages</h3>
+              <p class="project-desc">
+                Built and managed multiple niche Instagram theme pages using a structured curate-and-repost content model, testing hooks, visual consistency, and audience retention.
+              </p>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card reveal">
+            <div class="project-media">
+              <!-- REPLACE: Swap src with a frame or thumbnail from your YouTube channel -->
+              <img
+                src="assets/images/project-youtube.svg"
+                alt="Faceless YouTube 2D animation placeholder"
+                loading="lazy"
+                width="1200"
+                height="780"
+              >
+              <span class="project-status">2D Animation</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>YOUTUBE</span>
+                <span>STORYTELLING</span>
+              </div>
+              <h3 class="project-title">Faceless YouTube Channel</h3>
+              <p class="project-desc">
+                Planning and producing 2D animated faceless videos end to end—developing video concepts, writing tight scripts, animating scenes, and editing for retention.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         04 // EDUCATION SECTION
+    ========================================================== -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-bar reveal">
+          <span class="section-index"><span class="sq" aria-hidden="true"></span>04 / EDUCATION</span>
+          <span class="section-tag">FOUNDATION</span>
+        </div>
+
+        <div class="section-head-split reveal">
+          <h2 class="section-title">LEARNING BY STUDYING &amp; COMPETING</h2>
+        </div>
+
+        <div class="education-grid">
+          <article class="edu-card reveal">
+            <div class="edu-card-header">
+              <div>
+                <span class="edu-kicker">SCHOOLING</span>
+                <h3 class="edu-title">Higher Secondary (Class 12 / Plus Two)</h3>
+              </div>
+              <span class="edu-pill">Vijaya HSS</span>
+            </div>
+            <p class="edu-desc">
+              Completed Higher Secondary education at Vijaya HSS while building practical creative and technical skills outside the classroom.
+            </p>
+            <div class="edu-footer">
+              <span class="edu-figure">CLASS 12</span>
+              <span class="edu-sub">Plus Two Graduate</span>
+            </div>
+          </article>
+
+          <article class="edu-card edu-card--highlight reveal">
+            <div class="edu-card-header">
+              <div>
+                <span class="edu-kicker">SPECIALIZED IT TRACK</span>
+                <h3 class="edu-title">Little Kites IT Program</h3>
+              </div>
+              <span class="edu-pill edu-pill--accent">3 Years</span>
+            </div>
+            <p class="edu-desc">
+              Three years of hands-on training in programming, web development, animation, game making, and typing—plus actively participating in IT competitions.
+            </p>
+            <ul class="edu-tags" aria-label="Little Kites focus areas">
+              <li>Programming</li>
+              <li>Web Dev</li>
+              <li>Animation</li>
+              <li>Game Making</li>
+              <li>Fast Typing</li>
+              <li>IT Competitions</li>
+            </ul>
+            <div class="edu-footer">
+              <span class="edu-figure">03 YRS</span>
+              <span class="edu-sub">Practical Tech &amp; Competitions</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         05 // INTERESTS SECTION
+    ========================================================== -->
+    <section class="section" id="interests">
+      <div class="container">
+        <div class="section-bar reveal">
+          <span class="section-index"><span class="sq" aria-hidden="true"></span>05 / INTERESTS</span>
+          <span class="section-tag">HABITS &amp; CURIOSITY</span>
+        </div>
+
+        <div class="section-head-split reveal">
+          <h2 class="section-title">WHAT KEEPS ME DISCIPLINED &amp; CURIOUS</h2>
+        </div>
+
+        <div class="interests-grid">
+          <article class="interest-card reveal">
+            <span class="card-dot" aria-hidden="true"></span>
+            <h3 class="interest-title">Martial Arts</h3>
+            <p class="interest-desc">Judo, karate, and boxing—building focus, composure, and steady discipline.</p>
+          </article>
+
+          <article class="interest-card reveal">
+            <span class="card-dot" aria-hidden="true"></span>
+            <h3 class="interest-title">Fitness</h3>
+            <p class="interest-desc">Consistent strength and conditioning to match mental drive with physical energy.</p>
+          </article>
+
+          <article class="interest-card reveal">
+            <span class="card-dot" aria-hidden="true"></span>
+            <h3 class="interest-title">Sketching</h3>
+            <p class="interest-desc">Pencil sketches and clean stylized line art that sharpen my design eye.</p>
+          </article>
+
+          <article class="interest-card reveal">
+            <span class="card-dot" aria-hidden="true"></span>
+            <h3 class="interest-title">Content Creation</h3>
+            <p class="interest-desc">Breaking down what makes short videos, visuals, and ideas hold attention.</p>
+          </article>
+
+          <article class="interest-card reveal">
+            <span class="card-dot" aria-hidden="true"></span>
+            <h3 class="interest-title">Stock Market Investing</h3>
+            <p class="interest-desc">Beginner investor learning company fundamentals, patience, and long-term thinking.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         06 // CONTACT & FOOTER SECTION
+    ========================================================== -->
+    <footer class="section contact-footer" id="contact">
+      <div class="container">
+        <div class="section-bar reveal">
+          <span class="section-index"><span class="sq" aria-hidden="true"></span>06 / CONTACT</span>
+          <span class="section-tag">OPEN TO OPPORTUNITIES &amp; AUSBILDUNG</span>
+        </div>
+
+        <div class="footer-grid">
+          <!-- Left column: Bio & CV CTA -->
+          <div class="footer-lead reveal">
+            <div class="german-badge german-badge--compact">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              <span>Currently learning German &#127465;&#127466;</span>
+            </div>
+            <h2 class="footer-heading">LET'S BUILD SOMETHING SHARP.</h2>
+            <p class="footer-note">
+              Looking for creative collaborations, freelance web/logo work, or Ausbildung opportunities in Germany. References available on request.
+            </p>
+            <div class="footer-actions">
+              <a class="btn btn-primary" href="assets/Devanand-CV.pdf" download data-cv-link>
+                <span>Download CV</span>
+                <span class="arrow" aria-hidden="true">&darr;</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Middle column: Structured quick-jump grid matching reference -->
+          <nav class="footer-nav-grid reveal" aria-label="Footer quick navigation">
+            <a class="footer-nav-item footer-nav-item--active" href="#top">
+              <span>Home</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+            <a class="footer-nav-item" href="#about">
+              <span>About</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+            <a class="footer-nav-item" href="#skills">
+              <span>Skills</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+            <a class="footer-nav-item" href="#projects">
+              <span>Projects</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+            <a class="footer-nav-item" href="#education">
+              <span>Education</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+            <a class="footer-nav-item" href="#interests">
+              <span>Interests</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </nav>
+
+          <!-- Right column: Contact placeholders -->
+          <div class="footer-details reveal">
+            <div class="contact-block">
+              <p class="contact-label">EMAIL (PLACEHOLDER)</p>
+              <!-- REPLACE: Replace with your real email address -->
+              <a class="contact-value" href="mailto:hello@devanand-placeholder.com">
+                hello@devanand-placeholder.com
+              </a>
+            </div>
+
+            <div class="contact-block">
+              <p class="contact-label">PHONE (PLACEHOLDER)</p>
+              <!-- REPLACE: Replace with your real phone number -->
+              <a class="contact-value" href="tel:+910000000000">
+                +91 00000 00000
+              </a>
+            </div>
+
+            <div class="contact-block">
+              <p class="contact-label">BEHANCE (PLACEHOLDER)</p>
+              <!-- REPLACE: Replace with your Behance profile URL -->
+              <a
+                class="contact-value contact-value--accent"
+                href="https://www.behance.net/your-username"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                behance.net/your-username &nearr;
+              </a>
+            </div>
+
+            <div class="contact-block">
+              <p class="contact-label">LOCATION</p>
+              <p class="contact-value contact-value--muted">Pulpally, Wayanad, Kerala, India</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-wordmark" aria-hidden="true">DEVANAND</div>
+
+        <div class="footer-bottom">
+          <p>&copy; <span id="current-year">2026</span> Devanand. Built with clean HTML, CSS &amp; JS.</p>
+          <p>References available on request.</p>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <div class="toast" id="cv-toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

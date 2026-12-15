@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" fill="none">
+  <defs>
+    <linearGradient id="leftTeal" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0%" stop-color="#19A5B8" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#141414" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#FF551A" stop-opacity="0.5"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="900" fill="#121212"/>
+  <rect width="800" height="900" fill="url(#leftTeal)"/>
+  <line x1="0" y1="225" x2="800" y2="225" stroke="#FFFFFF" stroke-opacity="0.06"/>
+  <line x1="0" y1="450" x2="800" y2="450" stroke="#FFFFFF" stroke-opacity="0.06"/>
+  <line x1="0" y1="675" x2="800" y2="675" stroke="#FFFFFF" stroke-opacity="0.06"/>
+  <line x1="400" y1="0" x2="400" y2="900" stroke="#FFFFFF" stroke-opacity="0.06"/>
+  <circle cx="400" cy="330" r="105" fill="#1B1B1B" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.5"/>
+  <path d="M210 820 C225 570 310 480 400 480 C490 480 575 570 590 820 Z" fill="#1B1B1B" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.5"/>
+  <rect x="190" y="685" width="420" height="72" rx="4" fill="#0A0A0A" fill-opacity="0.82" stroke="#FFFFFF" stroke-opacity="0.16"/>
+  <text x="400" y="717" text-anchor="middle" fill="#FF551A" font-family="monospace" font-size="14" letter-spacing="3">ABOUT PORTRAIT PLACEHOLDER</text>
+  <text x="400" y="741" text-anchor="middle" fill="#A0A0A0" font-family="sans-serif" font-size="13">Replace with your photo (assets/images/about-portrait.jpg)</text>
+</svg>

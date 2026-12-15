@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1000" fill="none">
+  <defs>
+    <radialGradient id="heroGlow" cx="55%" cy="38%" r="60%">
+      <stop offset="0%" stop-color="#FF551A" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#9E2A06" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#0A0A0A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="silhouette" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#272727"/>
+      <stop offset="100%" stop-color="#111111"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="1000" fill="#121212"/>
+  <rect width="900" height="1000" fill="url(#heroGlow)"/>
+  <circle cx="450" cy="400" r="260" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
+  <circle cx="450" cy="400" r="360" stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="1"/>
+  <path d="M450 220 C515 220 565 270 565 335 C565 400 515 450 450 450 C385 450 335 400 335 335 C335 270 385 220 450 220 Z" fill="url(#silhouette)" stroke="#FF551A" stroke-opacity="0.35" stroke-width="1.5"/>
+  <path d="M230 920 C245 640 340 530 450 530 C560 530 655 640 670 920 Z" fill="url(#silhouette)" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.5"/>
+  <rect x="290" y="740" width="320" height="72" rx="4" fill="#0A0A0A" fill-opacity="0.78" stroke="#FFFFFF" stroke-opacity="0.18"/>
+  <text x="450" y="772" text-anchor="middle" fill="#FF551A" font-family="monospace" font-size="14" letter-spacing="3">HERO PORTRAIT PLACEHOLDER</text>
+  <text x="450" y="796" text-anchor="middle" fill="#A0A0A0" font-family="sans-serif" font-size="13">Replace with your portrait (assets/images/hero-portrait.jpg)</text>
+</svg>
